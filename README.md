@@ -4,7 +4,7 @@ The Linux systems that the SysDeck app for Android downloads, and how the parts 
 
 ## Systems
 
-The files in [Releases](../../releases) are the official arm64 container images, byte for byte. `build.py` downloads them from their authors and checks them against these digests, which the app checks again.
+The files in [`images`](images) are the official arm64 container images, byte for byte. `build.py` downloads them from their authors and checks them against these digests, which the app checks again.
 
 | File | From | SHA-256 | Source code |
 |---|---|---|---|
